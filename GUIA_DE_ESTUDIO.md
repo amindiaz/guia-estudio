@@ -1,6 +1,6 @@
 # Guía de estudio · Luna y Papel
 
-Archivo personal, fuera del repositorio. Las rutas parten de `repositorio/`.
+Las rutas parten de la raíz del repositorio del proyecto: https://github.com/amindiaz/Tienda-Luna-y-Papel
 
 ## 1. El proyecto en una frase
 
