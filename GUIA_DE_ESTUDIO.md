@@ -276,8 +276,8 @@ Frase para la presentación: *"Ocultar un botón no protege; la protección real
 ## 11. Cómo encenderlo para la demostración
 
 1. Abrir Docker Desktop.
-2. En `repositorio\backend`: `.\iniciar.ps1`.
-3. En `repositorio\frontend`: `npm ci`, `npm run build`, `npm start`.
+2. En `backend`: `.\iniciar.ps1`.
+3. En `frontend`: `npm ci`, `npm run build`, `npm start`.
 4. Abrir http://localhost:3000. Swagger: http://localhost:8081/swagger-ui.html (y 8082 a 8085).
 5. Cuentas de prueba en `backend/.env.example`.
 
